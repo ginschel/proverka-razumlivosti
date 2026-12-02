@@ -1,0 +1,13 @@
+node_modules/
+.cache/
+dist/
+*.log
+data/dictionary-diagnostics.json
+
+# Local configuration and export inventory
+.openai/
+.sites-runtime/
+.env
+.env.*
+!.env.example
+EXPORT_MANIFEST.json

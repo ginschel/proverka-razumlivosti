@@ -1,0 +1,10 @@
+{
+  "id": "./", "name": "Prověrka razumlivosti", "short_name": "Prověrka",
+  "description": "A prototype to help review the intelligibility of Medžuslovjansky texts.",
+  "lang": "en", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#f6f3eb", "theme_color": "#2c452d",
+  "icons": [
+    { "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

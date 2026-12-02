@@ -1,0 +1,4 @@
+[
+  { "id": "mark", "title": "Evangelje Marka", "source": "Evangelje_Marka_improved.md", "asset": "marka-reader.json", "chapters": 16, "github": "https://raw.githubusercontent.com/ginschel/sbornik-novogo-zaveta/master/translations/Evangelje_Marka.md", "githubPage": "https://github.com/ginschel/sbornik-novogo-zaveta/blob/master/translations/Evangelje_Marka.md" },
+  { "id": "john", "title": "Evangelje Joana", "source": "Evangelje_Joana_improved.md", "asset": "joana-reader.json", "chapters": 21, "github": "https://raw.githubusercontent.com/ginschel/sbornik-novogo-zaveta/master/translations/Evangelje_Joana.md", "githubPage": "https://github.com/ginschel/sbornik-novogo-zaveta/blob/master/translations/Evangelje_Joana.md" }
+]

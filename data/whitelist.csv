@@ -1,0 +1,312 @@
+id,lemma,etymological_lemma,stem,pos,addition,gender,animate,number_restriction,indeclinable,part_of_speech_tag,source_forms,register,notes
+whitelist:daby,daby,daby,,o,,,,,t,,daby;dabyh;dabys;dabyste;dabyhmo,standard,
+whitelist:joan,Joan,Joan,Joan,pn,,m,t,singular,f,m.anim.,Joana,standard,Joan
+whitelist:jakob,Jakob,Jakob,Jakob,pn,,m,t,singular,f,m.anim.,Jakoba,standard,
+whitelist:petr,Petr,Petr,Petr,pn,,m,t,singular,f,m.anim.,Petr,standard,
+whitelist:pilat,Pilat,Pilat,Pilat,pn,,m,t,singular,f,m.anim.,Pilat,standard,
+whitelist:simon,Simon,Simon,Simon,pn,,m,t,singular,f,m.anim.,Simona,standard,
+whitelist:ilija,Ilija,Ilija,Ilij,pn,,m,t,singular,f,f.,Ilija,standard,
+whitelist:marija,Marija,Marija,Marij,pn,,f,t,singular,f,f.,Marija,standard,
+whitelist:herod,Herod,Herod,Herod,pn,,m,t,singular,f,m.anim.,Herod,standard,
+whitelist:mojzes,Mojzes,Mojzes,Mojzes,pn,,m,t,singular,f,m.anim.,Mojzes,standard,
+whitelist:david,David,David,David,pn,,m,t,singular,f,m.anim.,Davida,standard,David
+whitelist:pasha,Pasha,Pasha,Pash,pn,,f,f,singular,f,f.,Pashu,standard,
+whitelist:andrej,Andrej,Andrej,Andrej,pn,,m,t,singular,f,m.anim.,Andreja,standard,
+whitelist:filip,Filip,Filip,Filip,pn,,m,t,singular,f,m.anim.,Filipa,standard,
+whitelist:galileja,Galileja,Galileja,Galilej,pn,,f,f,singular,f,f.,Galileji,standard,
+whitelist:jesus,Jesus,Jesus,Jesus,pn,,m,t,singular,f,m.anim.,Jesus,standard,
+whitelist:kaplan,kaplan,kaplan,kaplan,nn,,m,t,,f,m.,kaplanov,standard,
+whitelist:magdalena,Magdalena,Magdalena,Magdalen,pn,,f,t,singular,f,f.,Magdalena,standard,
+whitelist:alfejev,Alfejev,Alfejev,Alfejev,pn,,m,t,singular,f,m.anim.,Alfejeva,standard,
+whitelist:barabas,Barabas,Barabas,Barabas,pn,,m,t,singular,f,m.anim.,Barabasa,standard,
+whitelist:betanija,Betanija,Betanija,Betanij,pn,,f,f,singular,f,f.,Betanije,standard,Betaniji
+whitelist:cesar,Cesar,Cesar,Cesar,pn,,m,t,singular,f,m.anim.,Cesara,standard,
+whitelist:eloi,Eloi,Eloi,,o,,,,,t,,Eloi,standard,
+whitelist:herodjada,Herodjada,Herodjada,Herodjad,pn,,f,t,singular,f,f.,Herodjady,standard,
+whitelist:hosanna,Hosanna,Hosanna,,o,,,,,t,,Hosanna,standard,
+whitelist:ni,ni,ni,,o,,,,,t,,ni,standard,
+whitelist:synagoga,synagoga,synagoga,synagog,nn,,f,f,,f,f.,synagogy,standard,
+whitelist:jestliby,jestliby,jestliby,,o,,,,,t,,jestliby,standard,
+whitelist:izdan,izdan,izdan,,o,,,,,t,,izdan,standard,
+whitelist:parabola,parabola,parabola,parabol,nn,,f,f,,f,f.,parabolah;paraboly,standard,
+whitelist:abyh,abyh,abyh,,o,,,,,t,,abyh,standard,
+whitelist:aby,aby,aby,,o,,,,,t,,abyhmo;abys;abyste,standard,
+whitelist:čtoby,čtoby,čtoby,,o,,,,,t,,čtoby,standard,
+whitelist:figovy,figovy,figovy,figov,a,,,,,,adj.,figovo;figova,standard,
+whitelist:iskariotsky,Iskariotsky,Iskariotsky,Iskariot,a,,,,,,adj.,Iskariotsky;Iskariotskogo,standard,
+whitelist:jeriho,Jeriho,Jeriho,Jerih,pn,,n,f,singular,f,n.,Jeriha,standard,PRÜFEN: Kasusform und Lemma des Ortsnamens
+whitelist:judas,Judas,Judas,Judas,pn,,m,t,singular,f,m.anim.,Judas,standard,
+whitelist:judejsky,judejsky,judejsky,judejsk,a,,,,,,adj.,Judejskoj,standard,
+whitelist:kapernaum,Kapernaum,Kapernaum,Kapernaum,pn,,n,f,singular,f,n.,Kapernauma,standard,
+whitelist:mac,Mac,Mac,Mac,nn,,m,f,,f,m.,Mac,standard,PRÜFEN: Bezeichnung des Festes der ungesäuerten Brote
+whitelist:mytnik,mytnik,mytnik,mytnik,nn,,m,t,,f,m.anim.,mytnikami,standard,
+whitelist:nazaretsky,nazaretsky,nazaretsky,nazaretsk,a,,,,,,adj.,Nazaretsky,standard,
+whitelist:rabbi,Rabbi,Rabbi,,o,,,,,t,,Rabbi,standard,unflektierbare Anrede
+whitelist:sidon,Sidon,Sidon,Sidon,pn,,m,f,singular,f,m.,Sidona;Sidon,standard,
+whitelist:sotnik,sotnik,sotnik,sotnik,nn,,m,t,,f,m.anim.,sotnika;sotnik,standard,
+whitelist:tyr,Tyr,Tyr,Tyr,pn,,m,f,singular,f,m.,Tyra,standard,
+whitelist:ukrižovati,ukrižovati,ukrižovati,ukrižuje,v,,,,,,v.tr. pf.,ukrižovali;ukrižovan;Ukrižuj,standard,
+whitelist:zebedejev,Zebedejev,Zebedejev,Zebedejev,pn,,m,t,singular,f,m.anim.,Zebedejeva,standard,
+whitelist:abba,Abba,Abba,,o,,,,,t,,Abba,standard,unflektierbare Anrede
+whitelist:abiatar,Abiatar,Abiatar,Abiatar,pn,,m,t,singular,f,m.anim.,Abiatara,standard,
+whitelist:abraham,Abraham,Abraham,Abraham,pn,,m,t,singular,f,m.anim.,Abrahama,standard,
+whitelist:alabastrovy,alabastrovy,alabastrovy,alabastr,a,,,,,,adj.,alabastrovy,standard,
+whitelist:aleksandr,Aleksandr,Aleksandr,Aleksandr,pn,,m,t,singular,f,m.anim.,Aleksandra,standard,
+whitelist:arimateja,Arimateja,Arimateja,Arimatej,pn,,f,f,singular,f,f.,Arimateje,standard,PRÜFEN: Ortsname
+whitelist:atrium,atrium,atrium,atrium,nn,,n,f,,f,n.,atrium,standard,
+whitelist:bartolomej,Bartolomej,Bartolomej,Bartolomej,pn,,m,t,singular,f,m.anim.,Bartolomej,standard,
+whitelist:belzebub,Belzebub,Belzebub,Belzebub,pn,,m,t,singular,f,m.anim.,Belzebuba,standard,
+whitelist:betsaida,Betsaida,Betsaida,Betsaid,pn,,f,f,singular,f,f.,Betsaidy,standard,
+whitelist:boanerges,Boanerges,Boanerges,,o,,,,,t,,Boanerges,standard,PRÜFEN: vermutlich indeklinabel
+whitelist:budovnik,budovnik,budovnik,budovnik,nn,,m,t,,f,m.anim.,budovniki,standard,
+whitelist:dekapolsky,dekapolsky,dekapolsky,dekapolsk,a,,,,,,adj.,dekapolskyh,standard,
+whitelist:dekapol,Dekapol,Dekapol,Dekapol,pn,,m,f,singular,f,m.,Dekapolu,standard,
+whitelist:demon,demon,demon,demon,nn,,m,t,,f,m.anim.,demonov,standard,
+whitelist:effetah,Effetah,Effetah,,o,,,,,t,,Effetah,standard,"aramäische Befehlsform, unverändert"
+whitelist:farisej,farisej,farisej,farisej,nn,,m,t,,f,m.anim.,Farisejev,standard,
+whitelist:farisejsky,farisejsky,farisejsky,farisejsk,a,,,,,,adj.,farisejskogo,standard,
+whitelist:flakončik,flakončik,flakončik,flakončik,nn,,m,f,,f,m.,flakončik,standard,
+whitelist:galilejec,Galilejec,Galilejec,Galilejc,nn,,m,t,,f,m.anim.,Galilejec,standard,
+whitelist:galilejsky,galilejsky,galilejsky,galilejsk,a,,,,,,adj.,Galilejskogo,standard,
+whitelist:genezaret,Genezaret,Genezaret,Genezaret,pn,,m,f,singular,f,m.,Genezaret,standard,
+whitelist:gerazensky,gerazensky,gerazensky,gerazensk,a,,,,,,adj.,Gerazenskogo,standard,
+whitelist:getsemani,Getsemani,Getsemani,Getsemani,pn,,m,f,singular,t,m.,Getsemani,standard,vermutlich indeklinabel
+whitelist:golgota,Golgota,Golgota,Golgot,pn,,f,f,singular,f,f.,Golgota,standard,
+whitelist:gospodnji,gospodnji,gospodnji,gospodnj,a,,,,,,adj.,Gospodnji,standard,
+whitelist:gospod,gospod,gospod,gospod,nn,,m,t,,f,m.anim.,gospodom,standard,
+whitelist:herodijan,Herodijan,Herodijan,Herodijan,nn,,m,t,,f,m.anim.,Herodijanov,standard,
+whitelist:herodovy,Herodovy,Herodovy,Herodov,a,,,,,,adj.,herodovogo,standard,
+whitelist:hotby,hotby,hotby,,o,,,,,t,,Hotby,standard,PRÜFEN: konzessive Partikel
+whitelist:isaak,Isaak,Isaak,Isaak,pn,,m,t,singular,f,m.anim.,Isaaka,standard,
+whitelist:izaja,Izaja,Izaja,Izaj,pn,,f,t,singular,f,f.,Izaja,standard,
+whitelist:jair,Jair,Jair,Jair,pn,,m,t,singular,f,m.anim.,Jair,standard,
+whitelist:jordan,Jordan,Jordan,Jordan,pn,,m,f,singular,f,m.,Jordan,standard,
+whitelist:kafarnaum,Kafarnaum,Kafarnaum,Kafarnaum,pn,,n,t,singular,f,n.,Kafarnauma,standard,
+whitelist:kakby,kakby,kakby,,o,,,,,t,,kakby,standard,
+whitelist:kanaanejsky,kanaanejsky,kanaanejsky,kanaanejsk,a,,,,,,adj.,Kanaanejskogo,standard,
+whitelist:kesarija,Kesarija,Kesarija,Kesarij,pn,,f,f,singular,f,f.,Kesarije,standard,
+whitelist:kohorta,kohorta,kohorta,kohort,nn,,f,f,,f,f.,kohortu,standard,
+whitelist:korban,Korban,Korban,,o,,,,,t,,Korban,standard,religiöser Fremdausdruck
+whitelist:kreščen,kreščen,kreščen,kreščen,o,,,,,t,,kreščen,archaic,
+whitelist:krstitelj,Krstitelj,Krstitelj,Krstitelj,nn,,m,t,,f,m.anim.,Krstiteljem,standard,
+whitelist:leprovaty,leprovaty,leprovaty,leprovat,a,,,,,,adj.,Leprovatogo;leprovaty,standard,
+whitelist:levi,Levi,Levi,Levi,pn,,m,t,singular,t,m.anim.,Levi,standard,vermutlich indeklinabel
+whitelist:matej,Matej,Matej,Matej,pn,,m,t,singular,f,m.anim.,Mateja,standard,
+whitelist:mirra,mirra,mirra,mirr,nn,,f,f,,f,f.,mirroju,standard,
+whitelist:nazarejsky,nazarejsky,nazarejsky,nazarejsk,a,,,,,,adj.,Nazarejskym,standard,
+whitelist:nazaret,Nazaret,Nazaret,Nazaret,pn,,m,f,singular,f,m.,Nazareta,standard,
+whitelist:neumyty,neumyty,neumyty,neumyt,a,,,,,,adj.,neumytymi,standard,
+whitelist:očima,očima,očima,,o,,,,,t,,očima,archaic,AR: unregelmäßige Dual-/Instrumentalform
+whitelist:olivny,olivny,olivny,olivn,a,,,,,,adj.,Olivnoj,standard,
+whitelist:pokrmiti,pokrmiti,pokrmiti,pokrmi,v,,,,,,v.tr. pf.,pokrmiti,standard,
+whitelist:post,post,post,post,nn,,m,f,,f,m.,post,standard,
+whitelist:postiti,postiti,postiti,posti,v,,,,,,v.intr. ipf.,postili;postęt,standard,
+whitelist:prorokovati,prorokovati,prorokovati,prorokuje,v,,,,,,v.intr. ipf.,Prorokuj,standard,
+whitelist:ruf,Ruf,Ruf,Ruf,pn,,m,t,singular,f,m.anim.,Rufa,standard,
+whitelist:sabakhtani,sabakhtani,sabakhtani,,o,,,,,t,,sabakhtani,standard,aramäischer Fremdausdruck
+whitelist:saducej,saducej,saducej,saducej,nn,,m,t,,f,m.anim.,Saduceje,standard,
+whitelist:saloma,Saloma,Saloma,Salom,pn,,f,t,singular,f,f.,Saloma,standard,
+whitelist:šata,šata,šata,šat,nn,,f,f,,f,f.,šaty,standard,
+whitelist:svetlišče,svetlišče,svetlišče,svetlišč,nn,,n,f,,f,n.,svetlišča,standard,
+whitelist:syrofenička,Syrofenička,Syrofenička,Syrofeničk,nn,,f,t,,f,f.,Syrofenička,standard,
+whitelist:tadej,Tadej,Tadej,Tadej,pn,,m,t,singular,f,m.anim.,Tadeja,standard,
+whitelist:talita,Talita,Talita,,o,,,,,t,,Talita,standard,aramäische Anrede
+whitelist:tomas,Tomas,Tomas,Tomas,pn,,m,t,singular,f,m.anim.,Tomasa,standard,
+whitelist:trstina,trstina,trstina,trstin,nn,,f,f,,f,f.,trstinu,standard,
+whitelist:ubijati,ubijati,ubijati,ubijaje,v,,,,,,v.tr. ipf.,ubijaj,standard,
+whitelist:uzdravljen,uzdravljen,uzdravljen,uzdravljen,o,,,,,t,,uzdravljen,archaic,AR: kurze/partizipiale Form
+whitelist:velbludsky,velbludsky,velbludsky,velbludsk,a,,,,,,adj.,velbludskoj,standard,
+whitelist:vinovy,vinovy,vinovy,vinov,a,,,,,,adj.,vinovogo,standard,
+whitelist:zajordanije,Zajordanije,Zajordanije,Zajordanij,pn,,n,f,singular,f,n.,Zajordanije,standard,
+whitelist:zapahny,zapahny,zapahny,zapahn,a,,,,,,adj.,zapahne,standard,
+whitelist:zebedej,Zebedej,Zebedej,Zebedej,pn,,m,t,singular,f,m.anim.,Zebedeja,standard,
+whitelist:židovka,židovka,židovka,židovk,nn,,f,t,,f,f.,židovky,standard,
+whitelist:kanaan,Kanaan,Kanaan,Kanaan,pn,,m,f,singular,f,m.,Kanaan,standard,
+whitelist:očiščen,očiščen,očiščen,,o,,,,,t,,očiščen,archaic,archaische Kurzform
+whitelist:šestdesetkratno,šestdesetkratno,šestdesetkratno,,o,,,,,t,,šestdesetkratno,standard,unflektiertes Zahladverb
+whitelist:tridesetkratno,tridesetkratno,tridesetkratno,,o,,,,,t,,tridesetkratno,standard,unflektiertes Zahladverb
+whitelist:kirena,Kirena,Kirena,Kiren,pn,,f,f,singular,f,f.,Kireny,standard,Ortsname
+whitelist:lamma,lamma,lamma,,o,,,,,t,,lamma,standard,"aramäisches Wort, unflektierbar"
+whitelist:jerusalem,Jerusalem,Jerusalem,Jerusalem,pn,,m,f,singular,f,m.,Jerusalema;Jerusalem;Jerusalemu,standard,
+whitelist:priběgti,priběgti,priběgti,priběži,v,,,,,,v.intr. pf.,priběgl;Priběgli,standard,
+whitelist:josef,Josef,Josef,Josef,pn,,m,t,singular,f,m.anim.,Josefa;Josef;Josefu,standard,
+whitelist:skarbnička,skarbnička,skarbnička,skarbničk,nn,,f,f,,f,f.,skarbničky,standard,
+whitelist:vladany,vladany,vladany,vladan,a,,,,,f,adj.,vladany,standard,
+whitelist:dalmanuta,Dalmanuta,Dalmanuta,Dalmanut,pn,,f,f,singular,f,f.,Dalmanuty,standard,Ortsname
+whitelist:idumeja,Idumeja,Idumeja,Idumej,pn,,f,f,singular,f,f.,Idumeje,standard,Ortsname
+whitelist:lata,lata,lata,lat,nn,,f,f,,f,f.,laty,standard,
+whitelist:mlynsky,mlynsky,mlynsky,mlynsk,a,,,,,f,adj.,mlynsky,standard,
+whitelist:počuti,počuti,počuti,počuje,v,,,,,,v.tr. pf.,počula,standard,
+whitelist:pomoliti,pomoliti,pomoliti,pomoli,v,,,,,,v.intr. pf.,pomolju,standard,
+whitelist:prěljubny,prěljubny,prěljubny,prěljubn,a,,,,,f,adj.,prěljubnym,standard,
+whitelist:prinositelj,prinositelj,prinositelj,prinositelj,nn,,m,t,,f,m.anim.,prinositeljam,standard,
+whitelist:propovědati,propovědati,propovědati,propověda,v,,,,,,v.tr. ipf.,propovědati,standard,
+whitelist:sějatelj,sějatelj,sějatelj,sějatelj,nn,,m,t,,f,m.anim.,Sějatelj,standard,
+whitelist:sramotiti,sramotiti,sramotiti,sramoti,v,,,,,,v.tr. ipf.,sramotili,standard,
+whitelist:svěčnik,svěčnik,svěčnik,svěčnik,nn,,m,f,,f,m.,svěčniku,standard,
+whitelist:timej,Timej,Timej,Timej,pn,,m,t,singular,f,m.anim.,Timej,standard,Personenname
+whitelist:lazar,Lazar,Lazar,Lazar,pn,,m,t,,,m.anim.,Lazar;Lazare,standard,Voc.sg von Lazar
+whitelist:marta,Marta,Marta,Mart,pn,,f,t,,,f.,Marta,standard,"Nom.sg, Eigenname (Martha)"
+whitelist:nikodem,Nikodem,Nikodem,Nikodem,pn,,m,t,,,m.anim.,Nikodem,standard,"Nom.sg, Eigenname (Nikodemus)"
+whitelist:natanael,Natanael,Natanael,Natanael,pn,,m,t,,,m.anim.,Natanael,standard,"Nom.sg, Eigenname (Nathanael)"
+whitelist:manna,manna,manna,mann,nn,,f,,,,f.,mannu,standard,Acc.sg (Manna)
+whitelist:utěšitelj,utěšitelj,utěšitelj,utěšitelj,nn,,m,t,,,m.anim.,utěšitelj,standard,Nom.sg (Tröster / Paraklet)
+whitelist:baranok,baranok,baranok,barank,nn,,m,t,,,m.anim.,Baranok,standard,Nom.sg (Lamm)
+whitelist:hvorovati,hvorovati,hvorovati,hvoruje,v,,,,,,v.tr. ipf.,hvoroval,standard,L-Partizip m.sg (war krank)
+whitelist:kajfas,Kajfas,Kajfas,Kajfas,pn,,m,t,,,m.anim.,Kajfas,standard,"Nom.sg, Eigenname (Kaiphas)"
+whitelist:kana,Kana,Kana,Kan,pn,,f,,,,f.,Kany,standard,Gen.sg (aus Kana)
+whitelist:samarija,Samarija,Samarija,Samarij,pn,,f,,,,f.,Samariji;Samariju,standard,Acc.sg von Samarija
+whitelist:siloe,Siloe,Siloe,Siloe,o,,,,,,,Siloe,standard,"indeklinabel, Eigenname (Siloah)"
+whitelist:annas,Annas,Annas,Annas,pn,,m,t,,,m.anim.,Annas,standard,"Nom.sg, Eigenname (Annas)"
+whitelist:betlehem,Betlehem,Betlehem,Betlehem,pn,,m,,,,m.,Betlehema,standard,Gen.sg (aus Bethlehem)
+whitelist:cedron,Cedron,Cedron,Cedron,pn,,m,,,,m.,Cedron,standard,Nom./Acc.sg (Kidron)
+whitelist:didymos,Didymos,Didymos,Didymos,pn,,m,t,,,m.anim.,Didymos,standard,"Nom.sg, Eigenname (Didymos)"
+whitelist:dvernička,dvernička,dvernička,dverničk,nn,,f,t,,,f.,dvernička,standard,Nom.sg (Pförtnerin / Türlein)
+whitelist:effrem,Effrem,Effrem,Effrem,pn,,m,,,,m.,Effrem,standard,"Nom.sg, Eigenname (Ephraim)"
+whitelist:enon,Enon,Enon,Enon,pn,,m,,,,m.,Enonu,standard,Dat./Loc./Acc.sg (Änon)
+whitelist:gabbata,Gabbata,Gabbata,Gabbat,o,,,,,,,Gabbata,standard,"Nom.sg, Eigenname (Gabbata)"
+whitelist:hvalitelj,hvalitelj,hvalitelj,hvalitelj,nn,,m,t,,,m.anim.,hvalitelji,standard,Nom.pl (Lobpreisende)
+whitelist:kefas,Kefas,Kefas,Kefas,pn,,m,t,,,m.anim.,Kefas,standard,"Nom.sg, Eigenname (Kephas)"
+whitelist:kleofas,Kleofas,Kleofas,Kleofas,a,,m,t,,,m.anim.,Kleofasova,standard,Nom.sg f. (des Kleopas)
+whitelist:kolumnada,kolumnada,kolumnada,kolumnad,nn,,f,,,,f.,kolumnad,standard,Gen.pl (der Säulenhallen)
+whitelist:levit,Levit,Levit,Levit,pn,,m,t,,,m.anim.,Leviti,standard,Nom.pl / Gen.sg (Leviten)
+whitelist:litostrotos,Litostrotos,Litostrotos,Litostrotos,pn,,m,,,,m.,Litostrotos,standard,Nom.sg (Lithostrotos/Steinpflaster)
+whitelist:meleh,Meleh,Meleh,Meleh,pn,,m,,,,m.,Meleh,standard,"Nom.sg, Eigenname (Malchus)"
+whitelist:mesijas,Mesijas,Mesijas,Mesijas,pn,,m,t,,,m.anim.,Mesijas,standard,Nom.sg (Messias)
+whitelist:rimjanin,Rimjanin,Rimjanin,Rimjan,pn,,m,t,,,m.anim.,Rimjani,standard,Nom.pl (Römer)
+whitelist:salim,Salim,Salim,Salim,pn,,m,,,,m.,Salima,standard,Gen.sg (aus Salim)
+whitelist:salomon,Salomon,Salomon,Salomon,pn,,m,t,,,m.anim.,Salomona,standard,Gen./Acc.sg von Salomon
+whitelist:samaritanin,Samaritanin,Samaritanin,Samaritan,pn,,m,t,,,m.anim.,Samaritanov,standard,Gen./Acc.pl (der Samariter)
+whitelist:samaritansky,samaritansky,samaritansky,samaritansk,a,,,,,,adj.,samariantska,standard,Nom.sg f. / Nom.pl n. (samaritanisch)
+whitelist:šatka,šatka,šatka,šatk,nn,,f,,,,f.,šatku,standard,Acc./Dat./Loc.sg (Kopftuch/Tuch)
+whitelist:syhar,Syhar,Syhar,Syhar,pn,,m,,,,m.,Syhar,standard,"Nom.sg, Eigenname (Sychar)"
+whitelist:syjonjsky,syjonjsky,syjonjsky,syjonjsk,a,,,,,,adj.,Syjonjska,standard,Nom.sg f. (zionsch / von Zion)
+whitelist:tiberijada,Tiberijada,Tiberijada,Tiberijad,pn,,f,,,,f.,Tiberijady,standard,Gen.sg (von Tiberias)
+whitelist:tiberijadsky,tiberijadsky,tiberijadsky,tiberijadsk,a,,,,,,adj.,Tiberijadsko,standard,Nom.sg n. / Adv. (Tiberias-bezogen)
+whitelist:zloděj,zloděj,zloděj,zloděj,nn,,m,t,,,m.anim.,Zloděj;zlodějami,standard,Ins.pl (mit Räubern)
+whitelist:stadij,stadij,stadij,stadij,nn,,m,,,,m.,stadij,standard,
+whitelist:saul,Saul,Saul,Saul,pn,,m,t,,,m.anim.,Saul,standard,"Nom.sg, Eigenname"
+whitelist:pavel,Pavel,Pavel,Pavl,pn,,m,t,,,m.anim.,Pavel,standard,"Nom.sg, Eigenname"
+whitelist:antiohija,Antiohija,Antiohija,Antiohij,pn,,f,,,,f.,Antiohija,standard,
+whitelist:barnabas,Barnabas,Barnabas,Barnabas,pn,,m,t,,,m.anim.,Barnabasa,standard,
+whitelist:ananijas,Ananijas,Ananijas,Ananijas,pn,,m,t,,,m.anim.,Ananijasa,standard,
+whitelist:agripa,Agripa,Agripa,Agrip,pn,,m,t,,,m.anim.,Agripy,standard,
+whitelist:festus,Festus,Festus,Festus,pn,,m,t,,,m.anim.,Festusa,standard,
+whitelist:feliks,Feliks,Feliks,Feliks,pn,,m,t,,,m.anim.,Feliksa,standard,
+whitelist:kornelijus,Kornelijus,Kornelijus,Kornelij,pn,,m,t,,,m.anim.,Kornelijusa,standard,
+whitelist:silas,Silas,Silas,Silas,pn,,m,t,,,m.anim.,Silasa,standard,
+whitelist:timoteus,Timoteus,Timoteus,Timoteus,pn,,m,t,,,m.anim.,Timoteusa,standard,
+whitelist:akvila,Akvila,Akvila,Akvil,pn,,m,t,,,m.anim.,Akvila,standard,
+whitelist:bernike,Bernike,Bernike,Bernik,pn,,f,t,,,f.,Bernike,standard,
+whitelist:galion,Galion,Galion,Galion,pn,,m,t,,,m.anim.,Galiona,standard,
+whitelist:jazon,Jazon,Jazon,Jazon,pn,,m,t,,,m.anim.,Jazona,standard,
+whitelist:lizijas,Lizijas,Lizijas,Lizij,pn,,m,t,,,m.anim.,Lizijasa,standard,
+whitelist:apollos,Apollos,Apollos,Apollos,pn,,m,t,,,m.anim.,Apollosa,standard,
+whitelist:demetrijus,Demetrijus,Demetrijus,Demetrij,pn,,m,t,,,m.anim.,Demetrijusa,standard,
+whitelist:dijana,Dijana,Dijana,Dijan,pn,,f,t,,,f.,Dijany,standard,
+whitelist:dorkas,Dorkas,Dorkas,Dorkas,pn,,f,t,,,f.,Dorkasy,standard,
+whitelist:julius,Julius,Julius,Juli,pn,,m,t,,,m.anim.,Juliusa,standard,
+whitelist:marko,Marko,Marko,Mark,pn,,m,t,,,m.anim.,Marka,standard,
+whitelist:priskilla,Priskilla,Priskilla,Priskill,pn,,f,t,,,f.,Priskilly,standard,
+whitelist:samuel,Samuel,Samuel,Samuel,pn,,m,t,,,m.anim.,Samuela,standard,
+whitelist:aaron,Aaron,Aaron,Aaron,pn,,m,t,,,m.anim.,Aarona,standard,
+whitelist:agabus,Agabus,Agabus,Agabus,pn,,m,t,,,m.anim.,Agabusa,standard,
+whitelist:alfeus,Alfeus,Alfeus,Alfeus,pn,,m,t,,,m.anim.,Alfeusa,standard,
+whitelist:antipatr,Antipatr,Antipatr,Antipatr,pn,,m,t,,,m.anim.,Antipatra,standard,
+whitelist:apolon,Apolon,Apolon,Apolon,pn,,m,t,,,m.anim.,Apolona,standard,
+whitelist:aristarh,Aristarh,Aristarh,Aristarh,pn,,m,t,,,m.anim.,Aristarha,standard,
+whitelist:avgustus,Avgustus,Avgustus,Avgust,pn,,m,t,,,m.anim.,Avgusta,standard,
+whitelist:barjezus,Barjezus,Barjezus,Barjezus,pn,,m,t,,,m.anim.,Barjezusa,standard,
+whitelist:blasta,Blasta,Blasta,Blast,pn,,f,t,,,f.,Blasty,standard,
+whitelist:dionizijus,Dionizijus,Dionizijus,Dionizij,pn,,m,t,,,m.anim.,Dionizijusa,standard,
+whitelist:drusilla,Drusilla,Drusilla,Drusill,pn,,f,t,,,f.,Drusilly,standard,
+whitelist:elymas,Elymas,Elymas,Elymas,pn,,m,t,,,m.anim.,Elymasa,standard,
+whitelist:eneas,Eneas,Eneas,Eneas,pn,,m,t,,,m.anim.,Eneasa,standard,
+whitelist:erastas,Erastas,Erastas,Erast,pn,,m,t,,,m.anim.,Erasta,standard,
+whitelist:eutih,Eutih,Eutih,Eutih,pn,,m,t,,,m.anim.,Eutiha,standard,
+whitelist:gajus,Gajus,Gajus,Gaj,pn,,m,t,,,m.anim.,Gajusa,standard,
+whitelist:gamalijel,Gamalijel,Gamalijel,Gamalijel,pn,,m,t,,,m.anim.,Gamalijela,standard,
+whitelist:justus,Justus,Justus,Justus,pn,,m,t,,,m.anim.,Justusa,standard,
+whitelist:kandaces,Kandaces,Kandaces,Kandaces,pn,,f,t,,,f.,Kandaces,standard,
+whitelist:kastor,Kastor,Kastor,Kastor,pn,,m,t,,,m.anim.,Kastora,standard,
+whitelist:klavdij,Klavdij,Klavdij,Klavdij,pn,,m,t,,,m.anim.,Klavdija,standard,
+whitelist:krispus,Krispus,Krispus,Krispus,pn,,m,t,,,m.anim.,Krispusa,standard,
+whitelist:lucijus,Lucijus,Lucijus,Lucij,pn,,m,t,,,m.anim.,Lucijusa,standard,
+whitelist:lidija,Lidija,Lidija,Lidij,pn,,f,t,,,f.,Lidije,standard,
+whitelist:manahen,Manahen,Manahen,Manahen,pn,,m,t,,,m.anim.,Manahena,standard,
+whitelist:merkurijus,Merkurijus,Merkurijus,Merkurij,pn,,m,t,,,m.anim.,Merkurijusa,standard,
+whitelist:mnazon,Mnazon,Mnazon,Mnazon,pn,,m,t,,,m.anim.,Mnazona,standard,
+whitelist:moloha,Moloha,Moloha,Moloh,pn,,m,t,,,m.,Moloha,standard,
+whitelist:nikanor,Nikanor,Nikanor,Nikanor,pn,,m,t,,,m.anim.,Nikanora,standard,
+whitelist:nikola,Nikola,Nikola,Nikol,pn,,m,t,,,m.anim.,Nikoly,standard,
+whitelist:parmena,Parmena,Parmena,Parmen,pn,,m,t,,,m.anim.,Parmena,standard,
+whitelist:polluks,Polluks,Polluks,Polluks,pn,,m,t,,,m.anim.,Polluksa,standard,
+whitelist:prohor,Prohor,Prohor,Prohor,pn,,m,t,,,m.anim.,Prohora,standard,
+whitelist:publijus,Publijus,Publijus,Publij,pn,,m,t,,,m.anim.,Publijusa,standard,
+whitelist:remfan,Remfan,Remfan,Remfan,pn,,m,t,,,m.anim.,Remfana,standard,
+whitelist:sergijus,Sergijus,Sergijus,Sergij,pn,,m,t,,,m.anim.,Sergijusa,standard,
+whitelist:skevas,Skevas,Skevas,Skevas,pn,,m,t,,,m.anim.,Skevasa,standard,
+whitelist:sopater,Sopater,Sopater,Sopater,pn,,m,t,,,m.anim.,Sopatera,standard,
+whitelist:sosten,Sosten,Sosten,Sosten,pn,,m,t,,,m.anim.,Sostena,standard,
+whitelist:teodas,Teodas,Teodas,Teodas,pn,,m,t,,,m.anim.,Teodasa,standard,
+whitelist:teofil,Teofil,Teofil,Teofil,pn,,m,t,,,m.anim.,Teofila,standard,
+whitelist:tertullus,Tertullus,Tertullus,Tertullus,pn,,m,t,,,m.anim.,Tertullusa,standard,
+whitelist:tihik,Tihik,Tihik,Tihik,pn,,m,t,,,m.anim.,Tihiha,standard,
+whitelist:timon,Timon,Timon,Timon,pn,,m,t,,,m.anim.,Timona,standard,
+whitelist:trofim,Trofim,Trofim,Trofim,pn,,m,t,,,m.anim.,Trofima,standard,
+whitelist:trogil,Trogil,Trogil,Trogil,pn,,m,t,,,m.anim.,Trogila,standard,
+whitelist:tyran,Tyran,Tyran,Tyran,pn,,m,t,,,m.anim.,Tyrana,standard,
+whitelist:damask,Damask,Damask,Damask,pn,,m,,singular,,m.,Damaske,standard,
+whitelist:joppa,Joppa,Joppa,Jopp,pn,,f,,singular,,f.,Joppy,standard,
+whitelist:cezarija,Cezarija,Cezarija,Cezarij,pn,,f,,singular,,f.,Cezarije,standard,
+whitelist:efez,Efez,Efez,Efez,pn,,m,,singular,,m.,Efeza,standard,
+whitelist:areopag,Areopag,Areopag,Areopag,pn,,m,,singular,,m.,Areopaga,standard,
+whitelist:berea,Berea,Berea,Bere,pn,,f,,singular,,f.,Bereje,standard,
+whitelist:derbe,Derbe,Derbe,Derb,pn,,f,,singular,,f.,Derbe,standard,
+whitelist:fesaloniki,Fesaloniki,Fesaloniki,Fesalonik,pn,,f,,singular,,f.,Fesalonik,standard,
+whitelist:ikonija,Ikonija,Ikonija,Ikonij,pn,,f,,singular,,f.,Ikonije,standard,
+whitelist:feničija,Feničija,Feničija,Feničij,pn,,f,,singular,,f.,Feničije,standard,
+whitelist:frygija,Frygija,Frygija,Frygij,pn,,f,,singular,,f.,Frygije,standard,
+whitelist:galatija,Galatija,Galatija,Galatij,pn,,f,,singular,,f.,Galatije,standard,
+whitelist:haran,Haran,Haran,Haran,pn,,m,,singular,,m.,Harana,standard,
+whitelist:judeja,Judeja,Judeja,Judej,pn,,f,,singular,,f.,Judeje,standard,
+whitelist:kilikija,Kilikija,Kilikija,Kilikij,pn,,f,,singular,,f.,Kilikije,standard,
+whitelist:kreta,Kreta,Kreta,Kret,pn,,f,,singular,,f.,Krety,standard,
+whitelist:lidda,Lidda,Lidda,Lidd,pn,,f,,singular,,f.,Liddy,standard,
+whitelist:lystra,Lystra,Lystra,Lystr,pn,,f,,singular,,f.,Lystry,standard,
+whitelist:milet,Milet,Milet,Milet,pn,,m,,singular,,m.,Mileta,standard,
+whitelist:pafa,Pafa,Pafa,Paf,pn,,f,,singular,,f.,Pafy,standard,
+whitelist:pamfilija,Pamfilija,Pamfilija,Pamfilij,pn,,f,,singular,,f.,Pamfilije,standard,
+whitelist:perga,Perga,Perga,Perg,pn,,f,,singular,,f.,Perge,standard,
+whitelist:sihem,Sihem,Sihem,Sihem,pn,,m,,singular,,m.,Sihema,standard,
+whitelist:sinaj,Sinaj,Sinaj,Sinaj,pn,,m,,singular,,m.,Sinaja,standard,
+whitelist:syrija,Syrija,Syrija,Syrij,pn,,f,,singular,,f.,Syrije,standard,
+whitelist:tarsus,Tarsus,Tarsus,Tarsus,pn,,m,,singular,,m.,Tarsusa,standard,
+whitelist:troada,Troada,Troada,Troad,pn,,f,,singular,,f.,Troady,standard,
+whitelist:achaja,Achaja,Achaja,Achaj,pn,,f,,singular,,f.,Achaje,standard,
+whitelist:aleksandrija,Aleksandrija,Aleksandrija,Aleksandrij,pn,,f,,singular,,f.,Aleksandrije,standard,
+whitelist:amfipol,Amfipol,Amfipol,Amfipol,pn,,m,,singular,,m.,Amfipola,standard,
+whitelist:atena,Atena,Atena,Aten,pn,,f,,singular,,f.,Ateny,standard,
+whitelist:babylon,Babylon,Babylon,Babylon,pn,,m,,singular,,m.,Babylona,standard,
+whitelist:bitinija,Bitinija,Bitinija,Bitinij,pn,,f,,singular,,f.,Bitinije,standard,
+whitelist:kenchreah,Kenchreah,Kenchreah,Kenchreah,pn,,f,,singular,,f.,Kenchreahy,standard,
+whitelist:knida,Knida,Knida,Knid,pn,,f,,singular,,f.,Knidy,standard,
+whitelist:korint,Korint,Korint,Korint,pn,,m,,singular,,m.,Korinta,standard,
+whitelist:likaonija,Likaonija,Likaonija,Likaonij,pn,,f,,singular,,f.,Likaonije,standard,
+whitelist:medi,Medi,Medi,Med,pn,,m,,plural,,m.,Medov,standard,
+whitelist:mizija,Mizija,Mizija,Mizij,pn,,f,,singular,,f.,Mizije,standard,
+whitelist:neapol,Neapol,Neapol,Neapol,pn,,m,,singular,,m.,Neapola,standard,
+whitelist:pafos,Pafos,Pafos,Pafos,pn,,m,,singular,,m.,Pafosa,standard,
+whitelist:patara,Patara,Patara,Patar,pn,,f,,singular,,f.,Patary,standard,
+whitelist:pergě,Pergě,Pergě,Perg,pn,,f,,singular,,f.,Pergě,standard,
+whitelist:pisidija,Pisidija,Pisidija,Pisidij,pn,,f,,singular,,f.,Pisidije,standard,
+whitelist:pont,Pont,Pont,Pont,pn,,m,,singular,,m.,Ponta,standard,
+whitelist:puteoli,Puteoli,Puteoli,Puteol,pn,,m,,plural,,m.,Puteolov,standard,
+whitelist:regium,Regium,Regium,Regium,pn,,n,,singular,,n.,Regiuma,standard,
+whitelist:rodos,Rodos,Rodos,Rodos,pn,,m,,singular,,m.,Rodosa,standard,
+whitelist:salamis,Salamis,Salamis,Salamis,pn,,f,,singular,,f.,Salamisy,standard,
+whitelist:samotracija,Samotracija,Samotracija,Samotracij,pn,,f,,singular,,f.,Samotracije,standard,
+whitelist:saron,Saron,Saron,Saron,pn,,m,,singular,,m.,Sarona,standard,
+whitelist:seleucija,Seleucija,Seleucija,Seleucij,pn,,f,,singular,,f.,Seleucije,standard,
+whitelist:samos,Samos,Samos,Samos,pn,,m,,singular,,m.,Samosa,standard,
+whitelist:sirakusa,Sirakusa,Sirakusa,Sirakus,pn,,f,,singular,,f.,Sirakusy,standard,

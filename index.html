@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="Read Interslavic and explore how understandable each word is across eleven Slavic languages.">
+  <title>Prověrka razumlivosti — Interslavic Reader</title>
+  <link rel="icon" href="./assets/favicon-loupe.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preload" href="./assets/fonts/Gentium-R.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#reading-text">Skip to the text</a>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Prověrka razumlivosti, home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><circle cx="13.5" cy="13.5" r="8.5"/><path d="m20 20 8 8"/></svg></span>
+        <span>Prověrka razumlivosti</span>
+      </a>
+      <div class="header-controls">
+        <div class="language-control">
+          <button id="language-toggle" class="language-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="language-menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6.5h14M5 17.5h14"/></svg>
+            <span id="language-label">All languages</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+          <div id="language-menu" class="dropdown language-menu" role="listbox" aria-label="Language for intelligibility ratings" hidden></div>
+        </div>
+        <span class="control-divider" aria-hidden="true"></span>
+        <button id="comments-toggle" class="comments-toggle" role="switch" aria-checked="true"><span class="switch" aria-hidden="true"><span></span></span><span>Comments</span></button>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="paper" aria-label="Interslavic reading text">
+      <div class="paper-heading">
+        <div class="book-heading">
+          <div class="book-control">
+            <h1 class="book-title"><button id="book-toggle" class="book-toggle" aria-haspopup="listbox" aria-controls="book-menu" aria-expanded="false"><span>Evangelje Marka</span><svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button></h1>
+            <div id="book-menu" class="dropdown book-menu" role="listbox" aria-label="Choose a text" hidden><button class="menu-option selected" role="option" aria-selected="true" data-book="mark"><span><strong>Evangelje Marka</strong><small>16 chapters</small></span><span class="option-check" aria-hidden="true">✓</span></button><button class="menu-option" role="option" aria-selected="false" data-book="john"><span><strong>Evangelje Joana</strong><small>21 chapters</small></span><span class="option-check" aria-hidden="true">✓</span></button></div>
+          </div>
+        </div>
+        <div class="chapter-control"><label for="chapter-select">CHAPTER</label><div class="select-wrap"><select id="chapter-select" aria-label="Choose a chapter" disabled><option>Loading…</option></select><svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div></div>
+      </div>
+      <div class="reader-guide">
+        <div class="score-legend" aria-label="Colour key"><span><i class="legend-dot high"></i>High</span><span><i class="legend-dot medium"></i>Partial</span><span><i class="legend-dot low"></i>Low</span><span class="legend-separator"></span><span><b class="wl-key">WL</b>Whitelist</span><span><b class="unknown-key">?</b>Unknown</span></div>
+        <span class="reader-guide-hint"><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 3 2 6 6 2-6 2-2 6-2-6-4-2 4-2 2-6ZM19 14l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z"/></svg>Select a word to explore its meaning</span>
+      </div>
+      <div id="loading" class="loading-state" role="status"><span class="loading-book" aria-hidden="true">¶</span><p>Preparing your text…</p><span>Words, meanings and language ratings</span></div>
+      <div id="error-state" class="error-state" role="alert" hidden><h2>The reading text could not be loaded.</h2><p id="error-message"></p><button class="secondary-button" id="retry-load">Try again</button></div>
+      <article id="reading-text" class="reading-text" tabindex="-1" aria-label="Evangelje Marka" aria-describedby="reader-keyboard-help" hidden></article>
+      <p id="reader-keyboard-help" class="sr-only">Press Tab to focus the first word. Use the left and right arrow keys to navigate words, Enter to open details, and Escape to close.</p>
+      <nav class="chapter-navigation" aria-label="Change chapter" hidden id="chapter-navigation"><button id="previous-chapter" class="secondary-button" disabled>Previous chapter</button><span id="chapter-counter">1 / 16</span><button id="next-chapter" class="secondary-button">Next chapter</button></nav>
+      <footer class="paper-footer"><span><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg>Copying includes only the reading text.</span></footer>
+    </section>
+    <footer class="app-footer"><span class="footer-meta">Dictionary-based estimates · <span id="available-languages">11</span> languages</span></footer>
+    <section class="project-info" aria-label="About this prototype">
+      <p class="prototype-notice">A vibe-coded prototype to help review the intelligibility of Medžuslovjansky texts.</p>
+      <div class="pwa-actions"><span id="offline-status" role="status">Preparing offline access…</span><button id="install-app" class="secondary-button" type="button" hidden>Install app</button><button id="update-app" class="secondary-button" type="button" hidden>Update available · Reload</button></div>
+      <details class="project-about"><summary>About this prototype &amp; sources</summary>
+        <p>This is an AI-assisted, vibe-coded prototype and a review aid. Its percentages are dictionary-based estimates, not measured comprehension probabilities or a validated test of what speakers understand.</p>
+        <p><strong>Dictionary and ratings:</strong> words, translations and language annotations come from the <a href="https://interslavic-dictionary.com/" target="_blank" rel="noopener noreferrer">Interslavic Dictionary</a>, using the bundled <code>basic.json</code> snapshot. The dictionary website's source is <a href="https://github.com/sonic16x/interslavic" target="_blank" rel="noopener noreferrer">sonic16x/interslavic</a>. Annotations map + to 100%, ~ to 50% and − to 0%. Missing ratings remain missing.</p>
+        <p><strong>Matching words to lemmas:</strong> <a href="https://github.com/medzuslovjansky/js-utils" target="_blank" rel="noopener noreferrer">@interslavic/utils 3.4.4 (MIT)</a> provides inflection and transliteration. This project's code generates an index of word forms from that library and looks forms up in it. It keeps alternative lemmas and meanings; you can select the intended meaning for one occurrence.</p>
+        <p><strong>Whitelist:</strong> project maintainers can provide their own whitelist lemmas in <code>data/whitelist.csv</code>, as done for these translations, to distinguish intentionally unofficial vocabulary from words that still need review. Whitelist words are grey and have no intelligibility percentage.</p>
+        <p><strong>Texts:</strong> online, the browser checks the latest <a href="https://github.com/ginschel/sbornik-novogo-zaveta/blob/master/translations/Evangelje_Marka.md" target="_blank" rel="noopener noreferrer">Evangelje Marka</a> and <a href="https://github.com/ginschel/sbornik-novogo-zaveta/blob/master/translations/Evangelje_Joana.md" target="_blank" rel="noopener noreferrer">Evangelje Joana</a> on GitHub and analyses changed text locally. Offline, or if the live copy cannot be loaded, it uses the bundled local improved Markdown translations.</p>
+        <p>Language settings, reading positions and meaning choices stay in this browser. After “Available offline” appears, both local translations are cached for offline reading. Use your browser's installation option where supported, or the Install app button when offered.</p>
+      </details>
+      <footer id="project-links" class="project-links" aria-label="Project and dictionary sources">
+        <a href="https://github.com/ginschel/proverka-razumlivosti" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>
+        <p>Dictionary words, translations and intelligibility ratings come from the <a href="https://interslavic-dictionary.com/" target="_blank" rel="noopener noreferrer">Interslavic Dictionary</a>, using a bundled <code>basic.json</code> snapshot.</p>
+      </footer>
+    </section>
+  </main>
+
+  <div id="word-backdrop" class="word-backdrop" hidden></div>
+  <section id="word-details" class="word-details" role="dialog" aria-modal="false" aria-labelledby="detail-word" hidden><div id="detail-content"></div></section>
+  <div id="announcements" class="sr-only" role="status" aria-live="polite"></div>
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>
